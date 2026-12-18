@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: Game Text Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: Game Text
+  m_TableCollectionNameGuidString: 961cbec75f0924a8c9c725f9e2a9df0e
+  m_Entries:
+  - m_Id: 305127424
+    m_Key: title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 313516032
+    m_Key: time
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710336
+    m_Key: subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710337
+    m_Key: play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710338
+    m_Key: quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710339
+    m_Key: record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710340
+    m_Key: no_record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710341
+    m_Key: scene_error
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710342
+    m_Key: next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710343
+    m_Key: go
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710344
+    m_Key: result
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710345
+    m_Key: won
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710346
+    m_Key: lost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710347
+    m_Key: replay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710348
+    m_Key: health
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710349
+    m_Key: delivered
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710350
+    m_Key: cargo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710351
+    m_Key: cargo_full
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710361
+    m_Key: merchant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710362
+    m_Key: courier
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710363
+    m_Key: intro_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710364
+    m_Key: intro_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710365
+    m_Key: win_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710366
+    m_Key: win_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710367
+    m_Key: lose_1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 317710368
+    m_Key: lose_2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2128184598528
+    m_Key: app_name
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 4859500934439632989
+  references:
+    version: 2
+    RefIds:
+    - rid: 4859500934439632989
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1797478276701
